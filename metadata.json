@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Wonderland",
+  "description": "A cinematic 3D Christmas village rendered in real time with Three.js, GSAP camera choreography, falling snow, glowing lights, and 9:16 Instagram Reel framing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

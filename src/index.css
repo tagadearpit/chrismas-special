@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #060c1b;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom hairline range scrubber */
+input[type="range"].wonderland-scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].wonderland-scrubber::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(255, 240, 200, 0.22);
+}
+
+input[type="range"].wonderland-scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #f5d07a;
+  border: 2px solid #091224;
+  margin-top: -4.5px;
+  box-shadow: 0 0 8px rgba(245, 208, 122, 0.55);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].wonderland-scrubber::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+input[type="range"].wonderland-scrubber::-moz-range-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(255, 240, 200, 0.22);
+}
+
+input[type="range"].wonderland-scrubber::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #f5d07a;
+  border: 2px solid #091224;
+  box-shadow: 0 0 8px rgba(245, 208, 122, 0.55);
+}
+
+/* Graceful loader snowflake spin */
+@keyframes snowflake-drift {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.snowflake-spin {
+  animation: snowflake-drift 12s linear infinite;
+}
+
+/* Golden finale title glow */
+.christmas-title-glow {
+  text-shadow:
+    0 2px 18px rgba(245, 196, 82, 0.55),
+    0 0 42px rgba(255, 180, 64, 0.35),
+    0 2px 4px rgba(4, 8, 20, 0.9);
+}
+
+.christmas-subtitle-glow {
+  text-shadow:
+    0 1px 12px rgba(255, 210, 125, 0.45),
+    0 1px 4px rgba(4, 8, 20, 0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake-spin {
+    animation: none;
+  }
+}
